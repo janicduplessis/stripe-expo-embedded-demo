@@ -73,7 +73,7 @@ function PaymentElementView({ intentConfig, elementConfig }: PaymentElementViewP
 
       {/* Payment Element */}
       <View>
-        {isLoaded && embeddedPaymentElementView}
+        {embeddedPaymentElementView}
       </View>
       {/* Loading Indicator */}
       {!loadingError && !isLoaded && (
