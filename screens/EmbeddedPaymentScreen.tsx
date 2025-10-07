@@ -73,16 +73,15 @@ function PaymentElementView({ intentConfig, elementConfig }: PaymentElementViewP
 
       {/* Payment Element */}
       <View>
-        {embeddedPaymentElementView}
+        {isLoaded && embeddedPaymentElementView}
       </View>
-
-      {/* Loading Indicator
+      {/* Loading Indicator */}
       {!loadingError && !isLoaded && (
         <View style={styles.loadingContainer}>
           <ActivityIndicator size="large" color="#635BFF" />
           <Text style={styles.loadingText}>Loading payment methods...</Text>
         </View>
-      )} */}
+      )}
 
       {/* Selected Payment Option Display */}
       <View style={styles.selectedOptionContainer}>
